@@ -1,0 +1,1416 @@
+/* Desktop */
+
+html {
+    box-sizing: border-box;
+}
+
+*, *:before, *:after {
+    box-sizing: inherit;
+}
+
+body {
+    margin: 0;
+    background-color: #FAEEE7;
+}
+
+img {
+    max-width: 100%;
+}
+
+
+/* Header */
+
+header {
+    background-color: #FAEEE7;
+    width: 100%;
+    height: 100px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 10;
+}
+
+.navbar {
+    display: grid;
+    grid-template-columns: 1fr 3fr;
+    height: 100%;
+    padding: 10px 30px;
+}
+
+.logo {
+    display: block;
+    width: 100%;
+    max-width: 100px;
+    max-height: 80px;
+    margin: auto 0;
+}
+
+.navbar a {
+    margin: auto 0;
+}
+
+.nav-links {
+    display: grid;
+    grid-template-columns: auto auto auto auto;
+    column-gap: 30px;
+    width: auto;
+    margin: auto 0 auto auto;
+    text-align: right;
+}
+
+.nav-links a {
+    color: #811F18;
+    font-family: "Avenir", sans-serif;
+    font-weight: 500;
+    font-size: 22px;
+    text-decoration: none;
+}
+
+.nav-links a:hover {
+    color: #6E7840;
+}
+
+.header-scallop {
+    position: absolute;
+    top: 85%;
+    left: 0;
+    width: 100%;
+    height: 40px;
+    background-image: url("../images/single-scallop.png");
+    background-repeat: round;
+    background-size: auto 40px;
+}
+
+main {
+    padding-top: 100px;
+}
+
+
+/* Maroon Section */
+
+.maroon-section {
+    background-color: #811F18;
+    padding: 70px 0 40px 0;
+    position: relative;
+}
+
+.maroon-scallop {
+    position: absolute;
+    top: 99%;
+    left: 0;
+    width: 100%;
+    height: 40px;
+    background-image: url("../images/maroon-scallop.png");
+    background-repeat: round;
+    background-size: auto 40px;
+}
+
+
+/* Welcome */
+
+.welcome-section {
+    width: 97%;
+    margin: auto;
+}
+
+.welcome-box {
+    background-color: #6E7840;
+    border-radius: 45px;
+    padding: 50px 30px;
+    text-align: center;
+    color: #FAEEE7;
+}
+
+.welcome-title {
+    font-family: "lubaline", serif;
+    font-weight: 400;
+    font-size: 45px;
+    margin: 0;
+}
+
+.welcome-subtitle {
+    font-family: "scrapbooker-little", sans-serif;
+    font-weight: 400;
+    font-size: 19px;
+    margin: 10px 0 30px 0;
+}
+
+.welcome-box p {
+    font-family: "Avenir", sans-serif;
+    font-weight: 900;
+    font-size: 20px;
+    width: 85%;
+    margin: 0 auto 30px auto;
+}
+
+.contact-button {
+    display: inline-block;
+    background-color: #FAEEE7;
+    color: #811F18;
+    font-family: "sway-variable", sans-serif;
+    font-weight: 700;
+    font-size: 24px;
+    text-decoration: none;
+    border: 3px solid #811F18;
+    border-radius: 50px;
+    padding: 10px 65px;
+}
+
+.contact-button:hover {
+    background-color: #811F18;
+    color: #FAEEE7;
+}
+
+
+/* About Us */
+
+/* About Us */
+
+.about-section {
+    background-color: #FAEEE7;
+    width: 97%;
+    margin: 60px auto 0 auto;
+    padding: 2.5vw;
+    border-radius: 3vw;
+    display: grid;
+    grid-template-columns: 40% 55%;
+    column-gap: 5%;
+}
+
+.about-images {
+    margin: 0;
+}
+
+.about-images img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 5 / 8;
+    object-fit: cover;
+    border-radius: 1.2vw;
+}
+
+.about-text {
+    color: #811F18;
+    margin: 0;
+}
+
+.about-text h2 {
+    font-family: "sway-variable", sans-serif;
+    font-weight: 700;
+    font-size: 3vw;
+    margin: 0 0 1.2vw 0;
+    color: #6E7840;
+}
+
+.about-text p {
+    font-family: "Avenir", sans-serif;
+    font-weight: 500;
+    font-size: 1.3vw;
+    line-height: 1.2;
+    text-align: justify;
+    margin: 0 0 1vw 0;
+}
+
+/* Menu Navigation */
+
+.menu-navigation {
+    background-color: #6E7840;
+    padding: 80px 30px 65px 30px;
+}
+
+.menu-title {
+    font-family: "lubaline-regular-shine", sans-serif;
+    font-weight: 400;
+    font-size: 100px;
+    color: #FAEEE7;
+    text-align: left;
+    margin: 0 0 45px 0;
+}
+
+.menu-links {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+    column-gap: 30px;
+    width: 90%;
+    margin: auto;
+}
+
+.menu-links a {
+    background-color: #FAEEE7;
+    color: #811F18;
+    font-family: "Avenir", sans-serif;
+    font-weight: 900;
+    font-size: 22px;
+    text-align: center;
+    text-decoration: none;
+    border: 7px solid #811F18;
+    border-radius: 50px;
+    padding: 15px 10px;
+}
+
+.menu-links a:hover {
+    background-color: #811F18;
+    color: #FAEEE7;
+}
+
+
+/* Side Menu Navigation */
+
+.menu-wrapper {
+    display: grid;
+    grid-template-columns: 25% 50% 25%;
+    width: 100%;
+}
+
+.menu-sections {
+    grid-column: 1 / 4;
+    grid-row: 1;
+    min-width: 0;
+}
+
+.side-menu-track {
+    grid-column: 3 / 4;
+    grid-row: 1;
+    position: relative;
+    z-index: 9;
+    min-width: 0;
+    pointer-events: none;
+}
+
+.side-menu-nav {
+    display: block;
+    position: sticky;
+    top: 180px;
+    width: 145px;
+    max-width: 92%;
+    margin: 0 1vw 0 auto;
+    background-color:rgba(110, 120, 64, 0.9);
+    border-radius: 0.4in;
+    padding: 25px 8px;
+    text-align: center;
+    pointer-events: auto;
+}
+
+.side-menu-nav a {
+    display: block;
+    color: #FAEEE7;
+    font-family: "Avenir", sans-serif;
+    font-weight: 900;
+    font-size: 16px;
+    text-decoration: none;
+    text-align: center;
+    margin: 0 0 14px 0;
+    overflow-wrap: break-word;
+}
+
+.side-menu-nav a.last-link {
+    margin-bottom: 0;
+}
+
+.side-menu-nav a:hover {
+    color: #811F18;
+}
+
+#home,
+#about,
+#menu,
+#contact {
+    scroll-margin-top: 125px;
+}
+
+
+/* Menu Sections */
+
+.menu-section {
+    background-color: #FAEEE7;
+    color: #222222;
+    width: 100%;
+    margin: 0;
+    padding: 0 0 1.5in 0;
+    position: relative;
+    overflow: hidden;
+    scroll-margin-top: 125px;
+}
+
+
+/* Category Headers */
+
+.category-header {
+    width: 100%;
+    padding: 3vw 0;
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+}
+
+.pizza-section .category-header {
+    background-image: url("../images/Res_blue-header.png");
+}
+
+.salad-section .category-header {
+    background-image: url("../images/Res_red-header.png");
+}
+
+.sandwich-section .category-header {
+    background-image: url("../images/Res_green-header.png");
+}
+
+.appetizer-section .category-header {
+    background-image: url("../images/Res_blue-header.png");
+}
+
+.drinks-section .category-header {
+    background-image: url("../images/Res_red-header.png");
+}
+
+.category-header h2 {
+    display: inline-block;
+    background-color: #FAEEE7;
+    color: #222222;
+    font-family: "sway-variable", sans-serif;
+    font-weight: 800;
+    font-size: 60px;
+    border: 0.9vw solid #6E7840;
+    border-radius: 100px;
+    padding: 0.8vw 6vw;
+    margin: 0;
+}
+
+
+/* Category Introduction */
+
+.category-intro {
+    font-family: "Avenir", sans-serif;
+    font-weight: 900;
+    font-size: 17px;
+    line-height: 1.2;
+    text-align: center;
+    width: 75%;
+    margin: 2.5vw auto 5vw auto;
+}
+
+
+/* Menu Grid */
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: 25% 50% 25%;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    column-gap: 0;
+}
+
+
+/* Left Graphics */
+
+.graphics-left {
+    display: grid;
+    align-content: space-evenly;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+.graphics-left img {
+    display: block;
+    width: 100%;
+    max-width: 250px;
+    height: auto;
+    margin: 0 auto 0 0;
+}
+
+
+/* Right Graphics */
+
+.graphics-right {
+    display: grid;
+    align-content: space-evenly;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+.graphics-right img {
+    display: block;
+    width: 100%;
+    max-width: 250px;
+    height: auto;
+    margin: 0 0 0 auto;
+}
+
+
+/* Pizza Graphics */
+
+.pizza-section .menu-grid {
+    position: relative;
+}
+
+.pizza-section .graphics-left,
+.pizza-section .graphics-right {
+    position: relative;
+    display: block;
+}
+
+.pizza-section .graphics-left img.pizza-left-1 {
+    position: absolute;
+    top: 15%;
+    left: 0;
+    width: 85%;
+    max-width: 250px;
+    margin: 0;
+}
+
+.pizza-section .graphics-left img.pizza-left-2 {
+    position: absolute;
+    top: 57%;
+    left: 0;
+    width: 85%;
+    max-width: 250px;
+    margin: 0;
+}
+
+.pizza-section .graphics-right img.pizza-right-1 {
+    position: absolute;
+    top: 2%;
+    right: 0;
+    width: 95%;
+    max-width: 280px;
+    margin: 0;
+}
+
+.pizza-section .graphics-right img.pizza-right-2 {
+    position: absolute;
+    top: 36%;
+    right: 0;
+    width: 85%;
+    max-width: 250px;
+    margin: 0;
+}
+
+.pizza-section .graphics-right img.pizza-right-3 {
+    position: absolute;
+    top: 79%;
+    right: 0;
+    width: 40%;
+    max-width: 110px;
+    margin: 0;
+}
+
+
+/* Salad Graphics */
+
+.salad-section .graphics-left,
+.salad-section .graphics-right {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+}
+
+.salad-section .graphics-left img.salad-left-1 {
+    width: 80%;
+    max-width: 230px;
+    height: auto;
+    margin: 1vw auto 0 0;
+}
+
+.salad-section .graphics-left img.salad-left-2 {
+    width: 80%;
+    max-width: 230px;
+    height: auto;
+    margin: 16vw auto 0 0;
+}
+
+.salad-section .graphics-right img.salad-right-1 {
+    width: 80%;
+    max-width: 230px;
+    height: auto;
+    margin: 5vw 0 0 auto;
+}
+
+.salad-section .graphics-right img.salad-right-2 {
+    width: 80%;
+    max-width: 230px;
+    height: auto;
+    margin: 18vw 0 0 auto;
+}
+
+
+/* Menu Content */
+
+.menu-content {
+    min-width: 0;
+    padding: 0 3vw;
+}
+
+
+/* Menu Items */
+
+.SS-prices { 
+font-family: "Avenir", sans-serif;
+font-size: 18px;
+font-weight: 400;
+text-align: center;}
+
+.menu-item {
+    margin-bottom: 6vw;
+}
+
+.item-heading {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    column-gap: 1vw;
+    margin-bottom: 1.5vw;
+}
+
+.item-heading h3 {
+    font-family: "Avenir", sans-serif;
+    font-weight: 900;
+    font-size: 17.5px;
+    color: #222222;
+    margin: 0;
+}
+
+.price {
+    font-family: "Avenir", sans-serif;
+    font-weight: 400;
+    font-size: 16.5px;
+    color: #222222;
+    text-align: right;
+}
+
+.menu-item p {
+    font-family: "Avenir", sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    color: #222222;
+    line-height: 1.2;
+    text-align: justify;
+    margin: 0;
+}
+
+
+/* Vegetarian Symbol */
+
+.veggie-icon {
+    display: inline-block;
+    width: 1.3em;
+    height: auto;
+    vertical-align: middle;
+    margin-left: 4px;
+}
+
+
+/* Subcategory Titles */
+
+.subcategory-title {
+    font-family: "sway-variable", sans-serif;
+    font-weight: 700;
+    font-size: 24px;
+    text-align: center;
+    margin: 3vw 0;
+}
+
+
+/* Build Your Own Pizza */
+
+.pizza-section .special-box {
+    background-color: #FAEEE7;
+    width: 94%;
+    margin: 3vw auto 5vw auto;
+    padding: 2.5vw 2vw;
+    border: 0.8vw double #293781;
+    border-radius: 5vw;
+    text-align: center;
+}
+
+.pizza-section .special-box h3 {
+    font-family: "sway-variable", sans-serif;
+    font-weight: 700;
+    font-size: 25px;
+    line-height: 1.2;
+    color: #3A241B;
+    margin: 0 0 2vw 0;
+}
+
+
+/* Basic Cheese */
+
+.pizza-section .special-box h4.basic-cheese {
+    font-family: "Avenir", sans-serif;
+    font-weight: 900;
+    font-size: 17.5px;
+    color: #222222;
+    margin: 0 0 1vw 0;
+}
+
+
+/* Additional Toppings */
+
+.pizza-section .special-box h4.additional-toppings {
+    font-family: "sway-variable", sans-serif;
+    font-weight: 700;
+    font-size: 22px;
+    color: #222222;
+    margin: 2.5vw 0 1.5vw 0;
+}
+
+.pizza-section .special-box p {
+    font-family: "Avenir", sans-serif;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 1.2;
+    color: #222222;
+    text-align: center;
+    margin: 0 0 1vw 0;
+}
+
+.pizza-section .special-box .topping-price {
+    font-family: "Avenir", sans-serif;
+    font-weight: 500;
+    font-size: 15px;
+    text-align: center;
+    margin: 0 0 1vw 0;
+}
+
+.pizza-section .topping-group {
+    display: grid;
+    margin: 2.5vw 0 0 0;
+}
+
+.pizza-section .topping-group .topping-price {
+    grid-row: 1;
+}
+
+
+/* Appetizers */
+
+.appetizer-section .menu-grid {
+    padding-top: 5vw;
+}
+
+.appetizer-section .menu-item p,
+.appetizer-section .additional-info p {
+    font-family: "Avenir", sans-serif;
+    font-weight: 400;
+    font-size: 14px;
+    color: #222222;
+    line-height: 1.2;
+    text-align: left;
+    margin: 0;
+}
+
+
+.appetizer-section .additional-info {
+    margin-top: -4.5vw;
+}
+
+
+/* Drinks */
+
+.drinks-section .menu-grid {
+    padding-top: 3vw;
+}
+
+
+/* Beer, Wine, and Seltzer */
+
+.drinks-section .special-box {
+    background-color: #FAEEE7;
+    width: 94%;
+    margin: 3vw auto 5vw auto;
+    padding: 3vw 2vw;
+    border: 0.8vw double #811F18;
+    border-radius: 5vw;
+    text-align: center;
+}
+
+.drinks-section .special-box h3 {
+    font-family: "sway-variable", sans-serif;
+    font-weight: 700;
+    font-size: 25px;
+    line-height: 1.2;
+    color: #3A241B;
+    margin: 0 0 2.5vw 0;
+}
+
+.drinks-section .special-box p {
+    font-family: "Avenir", sans-serif;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 1.2;
+    color: #222222;
+    text-align: center;
+    margin: 0 0 1vw 0;
+}
+
+.drinks-section .special-box .topping-price {
+    font-family: "Avenir", sans-serif;
+    font-weight: 500;
+    font-size: 15px;
+    text-align: center;
+    margin: 0 0 1.5vw 0;
+}
+
+.drinks-section .topping-group {
+    margin: 0 0 3vw 0;
+}
+
+
+/* Soft Drinks */
+
+.drinks-section .special-box h4 {
+    font-family: "Avenir", sans-serif;
+    font-weight: 900;
+    font-size: 17px;
+    color: #222222;
+    margin: 0 0 1.5vw 0;
+}
+
+.drinks-section .soft-drink-price {
+    font-family: "Avenir", sans-serif;
+    font-weight: 400;
+    font-size: 15px;
+}
+
+
+/* Footer */
+
+footer {
+    background-color: #811F18;
+    width: 100%;
+    padding-bottom: 80px;
+}
+
+.footer-banner img {
+    transition: transform 0.8s ease;
+}
+
+.footer-banner img:hover {
+    transform: rotate(360deg);
+}
+
+.footer-banner {
+    width: 100%;
+    padding: 60px 0;
+}
+
+.footer-banner img {
+    display: block;
+    width: 50%;
+    max-width: 450px;
+    margin: auto;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 30% 40% 30%;
+    column-gap: 0;
+    background-color: #FAEEE7;
+    width: 100%;
+    padding: 60px 9%;
+}
+
+.footer-column {
+    color: #222222;
+    font-family: "Avenir", sans-serif;
+    text-align: left;
+    padding-right: 10px;
+}
+
+.footer-column h3 {
+    font-family: "Avenir", sans-serif;
+    font-weight: 900;
+    font-size: 18px;
+    margin: 0 0 12px 0;
+}
+
+.footer-column p {
+    font-family: "Avenir", sans-serif;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 1.4;
+    margin: 0;
+}
+
+.footer-column a {
+    color: #222222;
+    text-decoration: none;
+}
+
+.footer-column a:hover {
+    color: #811F18;
+}
+
+
+/* Tablet */
+
+@media (max-width: 800px) {
+
+    /* Header */
+
+    header {
+        height: 85px;
+    }
+
+    .navbar {
+        padding: 10px 20px;
+    }
+
+    .logo {
+        max-width: 85px;
+        max-height: 65px;
+    }
+
+    .nav-links {
+        column-gap: 20px;
+    }
+
+    .nav-links a {
+        font-size: 17px;
+    }
+
+    .header-scallop {
+        height: 30px;
+        background-size: auto 30px;
+    }
+
+    main {
+        padding-top: 85px;
+    }
+
+
+    /* Maroon Section */
+
+    .maroon-section {
+        padding: 55px 0 30px 0;
+    }
+
+    .maroon-scallop {
+        height: 30px;
+        background-size: auto 30px;
+    }
+
+
+    /* Welcome */
+
+    .welcome-section {
+        width: 95%;
+    }
+
+    .welcome-box {
+        padding: 40px 25px;
+        border-radius: 35px;
+    }
+
+    .welcome-title {
+        font-size: 38px;
+    }
+
+    .welcome-subtitle {
+        font-size: 14px;
+        margin: 10px 0 25px 0;
+    }
+
+    .welcome-box p {
+        font-size: 17px;
+        width: 90%;
+        margin: 0 auto 25px auto;
+    }
+
+    .contact-button {
+        font-size: 21px;
+        padding: 10px 50px;
+    }
+
+
+    /* About Us */
+
+    .about-section {
+        width: 95%;
+        margin: 45px auto 0 auto;
+    }
+
+    .about-text p {
+        font-size: 12px;
+    }
+
+
+    /* Menu Navigation */
+
+    .menu-navigation {
+        padding: 60px 20px 45px 20px;
+    }
+
+    .menu-title {
+        font-size: 75px;
+        margin-bottom: 30px;
+    }
+
+    .menu-links {
+        grid-template-columns: auto auto auto auto auto;
+        column-gap: 8px;
+        width: 100%;
+    }
+
+    .menu-links a {
+        font-size: 18px;
+        border-width: 5px;
+        padding: 10px 8px;
+    }
+
+
+    /* Category Headers */
+
+    .category-header h2 {
+        font-size: 7.5vw;
+        border-width: 6px;
+    }
+
+
+    /* Category Introduction */
+
+    .category-intro {
+        font-size: 2.08vw;
+    }
+
+
+    /* Menu Graphics */
+
+    .graphics-left img,
+    .graphics-right img {
+        max-width: 100%;
+    }
+
+    /* Pizza Graphics */
+
+    .pizza-section .graphics-left img.pizza-left-1 {
+        width: 100%;
+        max-width: 100%;
+        top: 15%;
+    }
+
+    .pizza-section .graphics-left img.pizza-left-2 {
+        width: 95%;
+        max-width: 100%;
+        top: 57%;
+    }
+
+    .pizza-section .graphics-right img.pizza-right-1 {
+        width: 100%;
+        max-width: 100%;
+        top: 2%;
+    }
+
+    .pizza-section .graphics-right img.pizza-right-2 {
+        width: 85%;
+        max-width: 100%;
+        top: 36%;
+    }
+
+    .pizza-section .graphics-right img.pizza-right-3 {
+        width: 40%;
+        max-width: 100%;
+        top: 79%;
+    }
+
+    /* Salad Graphics */
+
+    .salad-section .graphics-left,
+    .salad-section .graphics-right {
+        display: grid;
+        align-content: space-evenly;
+    }
+
+    .salad-section .graphics-left img.salad-left-1 {
+        width: 90%;
+        max-width: 100%;
+        margin: 0 auto 0 0;
+    }
+
+    .salad-section .graphics-left img.salad-left-2 {
+        width: 90%;
+        max-width: 100%;
+        margin: 0 auto 0 0;
+    }
+
+    .salad-section .graphics-right img.salad-right-1 {
+        width: 70%;
+        max-width: 100%;
+        margin: 0 0 0 auto;
+    }
+
+    .salad-section .graphics-right img.salad-right-2 {
+        width: 90%;
+        max-width: 100%;
+        margin: 0 0 0 auto;
+    }
+
+
+    /* Menu Grid */
+
+    .menu-content {
+        padding: 0 1vw;
+    }
+
+
+    /* Menu Items */
+
+    .SS-prices { 
+font-family: "Avenir", sans-serif;
+font-size: 14px;
+font-weight: 600;
+text-align: center;}
+
+    .item-heading h3 {
+        font-size: 2.18vw;
+    }
+
+    .price {
+        font-size: 2.03vw;
+    }
+
+    .menu-item p {
+        font-size: 14px;
+    }
+
+
+    /* Subcategory Titles */
+
+    .subcategory-title {
+        font-size: 3vw;
+    }
+
+
+    /* Build Your Own Pizza */
+
+    .pizza-section .special-box {
+        border-width: 6px;
+        border-radius: 4.5vw;
+    }
+
+    .pizza-section .special-box h3 {
+        font-size: 3.15vw;
+    }
+
+    .pizza-section .special-box h4.basic-cheese {
+        font-size: 2.18vw;
+    }
+
+    .pizza-section .special-box h4.additional-toppings {
+        font-size: 2.71vw;
+    }
+
+    .pizza-section .special-box p {
+        font-size: 12px;
+    }
+
+    .pizza-section .special-box .topping-price {
+        font-size: 1.9vw;
+    }
+
+
+    /* Appetizers */
+
+    .appetizer-section .menu-item p,
+    .appetizer-section .additional-info p {
+        font-size: 12px;
+    }
+
+
+    /* Beer, Wine, and Seltzer */
+
+    .drinks-section .special-box {
+        border-width: 6px;
+        border-radius: 4.5vw;
+    }
+
+    .drinks-section .special-box h3 {
+        font-size: 3.15vw;
+    }
+
+    .drinks-section .special-box p {
+        font-size: 12px;
+    }
+
+    .drinks-section .special-box .topping-price {
+        font-size: 1.84vw;
+    }
+
+    .drinks-section .special-box h4 {
+        font-size: 2.08vw;
+    }
+
+    .drinks-section .soft-drink-price {
+        font-size: 1.9vw;
+    }
+
+
+    /* Side Menu Navigation */
+
+    .side-menu-nav {
+        top: 150px;
+        width: 120px;
+        padding: 20px 5px;
+    }
+
+    .side-menu-nav a {
+        font-size: 13px;
+        margin-bottom: 12px;
+    }
+
+    /* Menu Sections */
+
+    .menu-section {
+        padding-bottom: 1in;
+        scroll-margin-top: 105px;
+    }
+
+    #home, #about, #menu, #contact {
+        scroll-margin-top: 105px;
+    }
+
+    /* Footer */
+
+    footer { padding-bottom: 60px; }
+    .footer-banner { padding: 45px 0; }
+    .footer-banner img { width: 50%; max-width: 350px; }
+    .footer-grid { grid-template-columns: 28% 44% 28%; column-gap: 0; padding: 45px 5%; }
+    .footer-column h3 { font-size: 15px; margin-bottom: 10px; }
+    .footer-column p { font-size: 12px; }
+
+}
+
+/* Mobile */
+
+@media (max-width: 500px) {
+
+    /* Header */
+
+    header {
+        height: 60px;
+    }
+
+    .navbar {
+        grid-template-columns: 1fr 4fr;
+        padding: 8px 10px;
+    }
+
+    .logo {
+        max-width: 50px;
+        max-height: 44px;
+    }
+
+    .nav-links {
+        column-gap: 10px;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+    }
+
+    .header-scallop {
+        height: 20px;
+        background-size: auto 20px;
+    }
+
+    main {
+        padding-top: 60px;
+    }
+
+
+    /* Maroon Section */
+
+    .maroon-section {
+        padding: 40px 0 20px 0;
+    }
+
+    .maroon-scallop {
+        height: 20px;
+        background-size: auto 20px;
+    }
+
+
+    /* Welcome */
+
+    .welcome-section {
+        width: 94%;
+    }
+
+    .welcome-box {
+        padding: 30px 15px;
+        border-radius: 25px;
+    }
+
+    .welcome-title {
+        font-size: 30px;
+    }
+
+    .welcome-subtitle {
+        font-size: 15px;
+        margin: 10px 0 20px 0;
+    }
+
+    .welcome-box p {
+        font-size: 14px;
+        width: 95%;
+        margin: 0 auto 20px auto;
+    }
+
+    .contact-button {
+        font-size: 18px;
+        padding: 8px 35px;
+    }
+
+
+    /* About Us */
+  
+    .about-text h2 {
+    font-size: 20px;
+    margin-bottom: 8px;
+}
+
+    .about-section {
+        width: 94%;
+        margin: 30px auto 0 auto;
+    }
+
+    .about-text p {
+        font-size: 12px;
+        line-height: 1.3;
+        text-align: justify;
+        hyphens: auto;
+        margin-bottom: 8px;
+    }
+
+
+    /* Menu Navigation */
+
+    .menu-navigation {
+        padding: 40px 12px 35px 12px;
+    }
+
+    .menu-title {
+        font-size: 45px;
+        margin-bottom: 25px;
+    }
+
+    .menu-links {
+        column-gap: 6px;
+        row-gap: 12px;
+        width: 100%;
+    }
+
+    .menu-links a {
+        font-size: 16px;
+        border-width: 3px;
+        padding: 10px 4px;
+    }
+
+
+    /* Category Headers */
+
+    .category-header h2 {
+        border-width: 3px;
+    }
+
+
+    /* Menu Grid */
+
+    .menu-content {
+        padding: 0 1vw;
+    }
+
+
+    /* Menu Items */
+     .SS-prices { 
+font-family: "Avenir", sans-serif;
+font-size: 12px;
+font-weight: 600;
+text-align: center;}
+
+    .menu-item p {
+        font-size: 12px;
+    }
+
+
+    /* Build Your Own Pizza */
+
+    .pizza-section .special-box {
+        width: 96%;
+        border-width: 4px;
+        border-radius: 5vw;
+        padding: 3vw 2vw;
+    }
+
+    .pizza-section .special-box p {
+        font-size: 9px;
+    }
+
+
+    /* Appetizers */
+
+    .appetizer-section .menu-item p,
+    .appetizer-section .additional-info p {
+        font-size: 9px;
+    }
+
+
+    /* Beer, Wine, and Seltzer */
+
+    .drinks-section .special-box {
+        width: 96%;
+        border-width: 4px;
+        border-radius: 5vw;
+        padding: 3vw 2vw;
+    }
+
+    .drinks-section .special-box p {
+        font-size: 9px;
+    }
+
+
+    /* Side Menu Navigation */
+
+    /* Side Menu Navigation */
+
+.side-menu-track {
+    display: block;
+}
+
+.side-menu-nav {
+    display: block;
+    top: 100px;
+    width: 100%;
+    max-width: 92%;
+    padding: 15px 3px;
+    border-radius: 0.2in;
+}
+
+.side-menu-nav a {
+    font-size: 9px;
+    margin-bottom: 10px;
+}
+
+    /* Menu Sections */
+
+    .menu-section {
+        padding-bottom: 0.6in;
+        scroll-margin-top: 75px;
+    }
+
+    #home, #about, #menu, #contact {
+        scroll-margin-top: 75px;
+    }
+
+    /* Footer */
+
+    footer { padding-bottom: 40px; }
+    .footer-banner { padding: 35px 0; }
+    .footer-banner img { width: 50%; }
+    .footer-grid { grid-template-columns: 27% 46% 27%; column-gap: 0; padding: 30px 3%; }
+    .footer-column { padding-right: 6px; }
+    .footer-column h3 { font-size: 14px; margin-bottom: 8px; }
+    .footer-column p { font-size: 12px; line-height: 1.4; }
+
+}
